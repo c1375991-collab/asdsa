@@ -30,3 +30,11 @@
 
 ## Настройки: `config/vintagerpg-common.toml`
 `destroyBlocks = false` (разрушение блоков), `explosionPower = 4.0`.
+
+
+## Update notes
+
+- The reload animation now has separate lower, insert, latch, and settle phases in first- and third-person views.
+- The item model uses the existing `loaded` item property: the empty model has no rocket, while the loaded model includes it.
+- Reload, insert, lock, shot, empty-click, and impact sound events are retained from the supplied source archive.
+- Block destruction is enabled by default in the common server config. The server performs the explosion, so block changes are synchronized to connected players. Existing installations may need `destroyBlocks=true` in `config/vintagerpg-common.toml` because an existing config value can override the new default.
