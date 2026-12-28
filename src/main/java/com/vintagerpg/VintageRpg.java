@@ -48,7 +48,7 @@ public class VintageRpg {
 
     static {
         ForgeConfigSpec.Builder b = new ForgeConfigSpec.Builder();
-        DESTROY_BLOCKS = b.comment("Rocket explosions break blocks").define("destroyBlocks", false);
+        DESTROY_BLOCKS = b.comment("Rocket explosions break blocks for everyone in the world; controlled by the server config").define("destroyBlocks", true);
         POWER = b.comment("Explosion power (TNT = 4)").defineInRange("explosionPower", 4.0, 1.0, 10.0);
         CONFIG = b.build();
     }
