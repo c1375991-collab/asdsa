@@ -1,0 +1,12 @@
+{
+ "item.vintagerpg.at_launcher": "Vintage AT Launcher",
+ "item.vintagerpg.rocket": "Ракета",
+ "entity.vintagerpg.rocket": "Ракета",
+ "tooltip.vintagerpg.loaded": "Заряжено",
+ "tooltip.vintagerpg.empty": "Не заряжено: удерживайте ПКМ",
+ "hud.vintagerpg.ammo": "Заряд: %s/1 | Ракеты: %s",
+ "subtitles.vintagerpg.shoot": "Выстрел гранатомёта",
+ "subtitles.vintagerpg.explode": "Взрыв ракеты",
+ "subtitles.vintagerpg.reload": "Перезарядка",
+ "subtitles.vintagerpg.empty": "Пустой щелчок"
+}

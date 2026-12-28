@@ -1,0 +1,38 @@
+{
+ "shoot": {
+  "subtitle": "subtitles.vintagerpg.shoot",
+  "sounds": [
+   "vintagerpg:shoot"
+  ]
+ },
+ "explode": {
+  "subtitle": "subtitles.vintagerpg.explode",
+  "sounds": [
+   "vintagerpg:explode"
+  ]
+ },
+ "reload_start": {
+  "subtitle": "subtitles.vintagerpg.reload",
+  "sounds": [
+   "vintagerpg:reload_start"
+  ]
+ },
+ "reload_insert": {
+  "subtitle": "subtitles.vintagerpg.reload",
+  "sounds": [
+   "vintagerpg:reload_insert"
+  ]
+ },
+ "reload_lock": {
+  "subtitle": "subtitles.vintagerpg.reload",
+  "sounds": [
+   "vintagerpg:reload_lock"
+  ]
+ },
+ "empty": {
+  "subtitle": "subtitles.vintagerpg.empty",
+  "sounds": [
+   "vintagerpg:empty"
+  ]
+ }
+}

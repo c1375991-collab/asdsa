@@ -1,0 +1,12 @@
+{
+ "item.vintagerpg.at_launcher": "Vintage AT Launcher",
+ "item.vintagerpg.rocket": "Rocket",
+ "entity.vintagerpg.rocket": "Rocket",
+ "tooltip.vintagerpg.loaded": "Loaded",
+ "tooltip.vintagerpg.empty": "Empty: hold right click",
+ "hud.vintagerpg.ammo": "Loaded: %s/1 | Rockets: %s",
+ "subtitles.vintagerpg.shoot": "Launcher fires",
+ "subtitles.vintagerpg.explode": "Rocket explodes",
+ "subtitles.vintagerpg.reload": "Reloading",
+ "subtitles.vintagerpg.empty": "Empty click"
+}

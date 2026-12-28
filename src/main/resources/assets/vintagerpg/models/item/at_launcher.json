@@ -1,0 +1,11 @@
+{
+ "parent": "vintagerpg:item/at_launcher_empty",
+ "overrides": [
+  {
+   "predicate": {
+    "vintagerpg:loaded": 1
+   },
+   "model": "vintagerpg:item/at_launcher_loaded"
+  }
+ ]
+}
